@@ -1,0 +1,6 @@
+{
+  "name": "Medicine Finder",
+  "description": "Centralized healthcare medicine discovery, pharmacy price comparison, and local pharmacy stock availability platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
